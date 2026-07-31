@@ -117,3 +117,5 @@ Ce projet évoluera progressivement avec l'ajout de nouvelles fonctionnalités l
 Manuela
 
 Projet personnel d'apprentissage et d'expérimentation autour du développement web, de l'intelligence artificielle et de la création numérique.
+
+
