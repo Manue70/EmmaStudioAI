@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from app.schemas import ProjetVideo
-from app.database import projets
+from app.database import charger_projets, sauvegarder_projets
 
 
 app = FastAPI(
@@ -17,15 +17,24 @@ def accueil():
         "version": "0.1.0"
     }
 
+
 @app.get("/projects")
 def liste_projets():
+
+    projets = charger_projets()
+
     return {
         "projets": projets
     }
 
 @app.post("/projects")
 def creer_projet(projet: ProjetVideo):
-    projets.append(projet)
+
+    projets = charger_projets()
+
+    projets.append(projet.model_dump())
+
+    sauvegarder_projets(projets)
 
     return {
         "message": "Projet vidéo créé avec succès 🎬",
