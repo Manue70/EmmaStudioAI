@@ -1,0 +1,102 @@
+.sidebar {
+    width: 260px;
+    min-height: calc(100vh - 90px);
+    flex-shrink: 0;
+    
+    background: #111827;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+/* Partie Ember */
+.sidebar-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+
+.ember-logo {
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+}
+
+
+.sidebar-header h2 {
+    margin: 10px 0 5px;
+    font-size: 30px;
+    color:rgb(226, 88, 34);
+}
+
+
+.sidebar-header p {
+    margin:  0;
+    color: rgb(178, 34, 34);
+    font-size: 20px;
+}
+
+
+hr {
+    margin: 25px 0;
+    border: none;
+    border-top: 1px solid #374151;
+}
+
+
+
+/* Menu */
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+.sidebar-menu a {
+    text-decoration: none;
+    color: #e5e7eb;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 20px;
+
+    transition: 0.3s;
+}
+
+
+.sidebar-menu a:hover {
+    background: #2563eb;
+    color: white;
+}
+
+
+@media (max-width: 768px) {
+
+
+    .sidebar {
+
+        width: 100%;
+        min-height: auto;
+
+    }
+
+
+    .sidebar-menu {
+
+        flex-direction: row;
+        flex-wrap: wrap;
+
+    }
+
+
+    .sidebar-menu a {
+
+        flex: 1;
+        min-width: 120px;
+
+    }
+
+}

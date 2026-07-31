@@ -1,0 +1,159 @@
+.header {
+
+    height: 90px;
+    background: #111827;
+    color: rgb(238, 60, 60);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 30px;
+
+    position: relative;
+
+}
+
+
+/* Ember à gauche */
+
+.header-left {
+
+    display: flex;
+    align-items: center;
+
+}
+
+
+.header-ember {
+
+    width: 100px;
+    height: 100px;
+
+    object-fit: contain;
+
+}
+
+
+
+/* Logo centré */
+
+.header-logo {
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    text-align: center;
+
+}
+
+
+.header-logo h1 {
+
+    margin: 0;
+    font-size: 28px;
+
+}
+
+
+.header-logo p {
+
+    margin: 5px 0 0;
+    color: #9ca3af;
+
+}
+
+
+
+/* Partie droite */
+
+.header-right {
+
+    position: relative;
+
+}
+
+
+.account-button {
+
+    background: transparent;
+    border: none;
+
+    color: white;
+
+    font-size: 25px;
+
+    cursor: pointer;
+
+}
+
+
+
+.dropdown {
+
+ 
+
+    right: 0;
+    top: 45px;
+
+    background: white;
+
+    border-radius: 10px;
+
+    padding: 10px;
+
+    width: 160px;
+
+}
+
+
+.dropdown button {
+
+    width: 100%;
+
+    border: none;
+
+    background: transparent;
+
+    cursor: pointer;
+
+    padding: 10px;
+
+}
+
+
+.dropdown button:hover {
+
+    background: #e5e7eb;
+
+}
+
+
+@media (max-width: 768px) {
+
+
+    .sidebar {
+
+        width: 100%;
+        min-height: auto;
+
+    }
+
+
+    .sidebar-menu {
+
+        flex-direction: row;
+        flex-wrap: wrap;
+
+    }
+
+
+    .sidebar-menu a {
+
+        flex: 1;
+        min-width: 120px;
+
+    }
+
+}
