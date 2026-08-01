@@ -1,19 +1,15 @@
-import React from "react";
-import "../styles/projects.css";
+function Script(){
 
+    return(
 
-function Projects() {
-
-    return (
-
-        <section className="projects">
+        <section>
 
             <h1>
-                🎬 Mes projets
+                📝 Éditeur de 
             </h1>
 
             <p>
-                Retrouve ici tous tes cscripts.
+                Ici Ember aidera à écrire les 
             </p>
 
         </section>
@@ -23,4 +19,4 @@ function Projects() {
 }
 
 
-export default Projects;
+export default Script;

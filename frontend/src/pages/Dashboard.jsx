@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import "../styles/dashboard.css";
 
 
@@ -32,9 +33,13 @@ function Dashboard() {
             <div className="dashboard-actions">
 
 
-                <div className="action-card">
+                <Link 
+                    to="/projects"
+                    className="action-card"
+                >
 
                     🎬
+
                     <h3>
                         Nouvelle vidéo
                     </h3>
@@ -43,13 +48,18 @@ function Dashboard() {
                         Créer un nouveau projet vidéo.
                     </p>
 
-                </div>
+                </Link>
 
 
 
-                <div className="action-card">
+
+                <Link 
+                    to="/scripts"
+                    className="action-card"
+                >
 
                     📝
+
                     <h3>
                         Nouveau script
                     </h3>
@@ -58,13 +68,18 @@ function Dashboard() {
                         Générer une histoire avec Ember.
                     </p>
 
-                </div>
+                </Link>
 
 
 
-                <div className="action-card">
+
+                <Link 
+                    to="/storyboard"
+                    className="action-card"
+                >
 
                     🖼️
+
                     <h3>
                         Storyboard
                     </h3>
@@ -73,10 +88,11 @@ function Dashboard() {
                         Organiser les scènes.
                     </p>
 
-                </div>
+                </Link>
 
 
             </div>
+
 
 
 
@@ -90,6 +106,7 @@ function Dashboard() {
                 </h2>
 
 
+
                 <div className="project-box">
 
                     Aucun projet pour le moment 🐉
@@ -97,7 +114,9 @@ function Dashboard() {
                 </div>
 
 
+
             </div>
+
 
 
         </section>

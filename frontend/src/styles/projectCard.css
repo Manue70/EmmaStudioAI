@@ -1,0 +1,224 @@
+.project-card {
+
+    width: 100%;
+
+    background: #1f2937;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    color: white;
+
+}
+
+
+.project-card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow: 0 20px 45px rgba(0,0,0,0.35);
+
+}
+
+
+/* Zone miniature */
+
+.project-thumbnail {
+
+    height: 160px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:60px;
+
+    background:#111827;
+
+}
+
+
+
+/* Informations */
+
+.project-info {
+
+    padding:20px;
+
+}
+
+
+.project-info h2 {
+
+    margin-bottom:15px;
+
+    font-size:22px;
+
+    color:white;
+
+}
+
+
+.project-info p {
+
+    margin:8px 0;
+
+    color:#d1d5db;
+
+}
+
+
+
+/* Progression */
+
+.project-progress {
+
+    margin-top:20px;
+
+}
+
+
+.project-progress span {
+
+    font-size:14px;
+
+    color:#9ca3af;
+
+}
+
+
+
+.progress-bar {
+
+    width:100%;
+
+    height:8px;
+
+    background:#374151;
+
+    border-radius:10px;
+
+    margin-top:8px;
+
+    overflow:hidden;
+
+}
+
+
+
+.progress-fill {
+
+    width:40%;
+
+    height:100%;
+
+    background:#7c3aed;
+
+    border-radius:10px;
+
+}
+
+
+
+/* Boutons */
+
+.project-actions {
+
+    display:flex;
+
+    gap:10px;
+
+    margin-top:20px;
+
+}
+
+
+
+.open-btn,
+.delete-btn {
+
+    flex:1;
+
+    padding:10px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-weight:600;
+
+}
+
+
+
+.open-btn {
+
+    background:#7c3aed;
+
+}
+
+
+
+.open-btn:hover {
+
+    background:#6d28d9;
+
+}
+
+
+
+.delete-btn {
+
+    background:#dc2626;
+
+}
+
+
+
+.delete-btn:hover {
+
+    background:#b91c1c;
+
+}
+
+.project-status {
+
+    margin-top:15px;
+
+    padding:8px 12px;
+
+    background:#374151;
+
+    border-radius:10px;
+
+    display:inline-block;
+
+    color:#f9fafb;
+
+    font-size:14px;
+
+}
+
+
+.progress-label {
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:8px;
+
+    color:#d1d5db;
+
+}

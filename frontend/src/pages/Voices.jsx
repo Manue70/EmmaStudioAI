@@ -1,26 +1,27 @@
-import React from "react";
-import "../styles/projects.css";
+function Voices() {
 
-
-function Projects() {
 
     return (
 
-        <section className="projects">
+        <section className="voices-page">
+
 
             <h1>
-                🎬 Mes projets
+                🎙️ Mes voix
             </h1>
 
+
             <p>
-                Retrouve ici toutes tes voix enregistrées.
+                Toutes tes voix et configurations audio seront disponibles ici.
             </p>
+
 
         </section>
 
     );
 
+
 }
 
 
-export default Projects;
+export default Voices;

@@ -1,26 +1,27 @@
-import React from "react";
-import "../styles/projects.css";
+function Storyboard() {
 
-
-function Projects() {
 
     return (
 
-        <section className="projects">
+        <section className="storyboard-page">
+
 
             <h1>
-                🎬 Mes projets
+                🖼️ Mes Storyboards
             </h1>
 
+
             <p>
-                Retrouve ici toutes tes storyboards.
+                Tous tes storyboards seront regroupés ici.
             </p>
+
 
         </section>
 
     );
 
+
 }
 
 
-export default Projects;
+export default Storyboard;
