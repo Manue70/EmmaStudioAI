@@ -1,0 +1,59 @@
+.storyboard-editor {
+
+    padding:40px;
+
+}
+
+
+
+.storyboard-header {
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+}
+
+
+
+.add-scene-btn {
+
+    padding:14px 22px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+
+
+.scenes-list {
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+}
+
+
+
+.empty-scenes {
+
+    grid-column:1 / -1;
+
+    text-align:center;
+
+    padding:50px;
+
+}

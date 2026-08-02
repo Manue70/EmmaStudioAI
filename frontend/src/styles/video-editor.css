@@ -1,0 +1,141 @@
+.video-editor {
+
+    padding:40px;
+
+}
+
+
+
+.video-header {
+
+    margin-bottom:30px;
+
+}
+
+
+
+.video-status-grid {
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+
+
+.video-preview {
+
+    margin-top:40px;
+
+    background:white;
+
+    min-height:250px;
+
+    border-radius:20px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:40px;
+
+}
+
+
+
+.video-preview p {
+
+    font-size:16px;
+
+}
+
+
+
+.generate-video-btn {
+
+    margin-top:30px;
+
+    padding:15px 30px;
+
+    border:none;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}
+
+.video-message {
+
+    margin-top:20px;
+
+    padding:15px;
+
+    background:white;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    font-size:18px;
+
+}
+
+.render-box {
+
+    margin-top:30px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+}
+
+
+
+.progress-bar {
+
+    height:15px;
+
+    background:#ddd;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+
+
+.progress-fill {
+
+    height:100%;
+
+    background:#7c5cff;
+
+    transition:0.5s;
+
+}
+
+
+
+.render-box li {
+
+    list-style:none;
+
+    margin:10px;
+
+    font-size:18px;
+
+}

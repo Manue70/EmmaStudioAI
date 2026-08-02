@@ -54,7 +54,7 @@ function App() {
                 <Route path="/scripts" element={<Scripts />} />
 
 
-                <Route path="/projects/:id/script" element={<ScriptsEditor />} />
+                <Route path="/projects/:id/scriptEditor" element={<ScriptsEditor />} />
 
 
                 <Route path="/projects/:id/storyboard" element={<StoryboardEditor />} />

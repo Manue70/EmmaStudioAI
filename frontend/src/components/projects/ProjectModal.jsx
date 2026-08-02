@@ -1,8 +1,9 @@
 import "../../styles/modal.css";
 import { useState } from "react";
+import { createProject } from "../../api/projectsApi";
 
 
-    function ProjectModal({ onClose, addProject }) {
+    function ProjectModal({ onClose, refreshProjects }) {
 
 
 
@@ -58,7 +59,13 @@ import { useState } from "react";
                         Type de vidéo
                     </label>
 
-                    <select>
+                    <select
+
+                        value={type}
+
+                        onChange={(e) => setType(e.target.value)}
+
+                    >
 
                         <option>YouTube</option>
                         <option>Shorts</option>
@@ -76,7 +83,13 @@ import { useState } from "react";
                         Langue
                     </label>
 
-                    <select>
+                    <select
+
+                        value={language}
+
+                        onChange={(e) => setLanguage(e.target.value)}
+
+                    >
 
                         <option>Français</option>
                         <option>English</option>
@@ -92,7 +105,13 @@ import { useState } from "react";
                         Style
                     </label>
 
-                    <select>
+                    <select
+
+                        value={style}
+
+                        onChange={(e) => setStyle(e.target.value)}
+
+                    >
 
                         <option>Réaliste</option>
                         <option>Cinématique</option>
@@ -110,7 +129,13 @@ import { useState } from "react";
                         Durée
                     </label>
 
-                    <select>
+                   <select
+
+                        value={duration}
+
+                        onChange={(e) => setDuration(e.target.value)}
+
+                    >
 
                         <option>30 secondes</option>
                         <option>1 minute</option>
@@ -135,35 +160,28 @@ import { useState } from "react";
 
                         className="create-btn"
 
-                        onClick={() => {
-
+                        onClick={async () => {
 
                             const newProject = {
-
-                                id: Date.now(),
 
                                 name:name,
 
                                 type:type,
 
-                                language:language,
-
                                 style:style,
 
-                                duration:duration,
-
-                                status:"Script",
-                                
-                                progress:10
+                                duration:duration
 
                             };
 
 
-                            addProject(newProject);
+                            await createProject(newProject);
+
+
+                            refreshProjects();
 
 
                             onClose();
-
 
                         }}
 

@@ -1,4 +1,8 @@
 import { useParams } from "react-router-dom";
+import { useEffect, useState } from "react";
+
+import { getProject } from "../api/projectsApi";
+
 import ProjectStepCard from "../components/projects/ProjectStepCard";
 import "../styles/project-details.css";
 
@@ -9,20 +13,25 @@ function ProjectDetails() {
     const { id } = useParams();
 
 
-
-    const projects = JSON.parse(
-
-        localStorage.getItem("emmaProjects")
-
-    ) || [];
+    const [project, setProject] = useState(null);
 
 
 
-    const project = projects.find(
+    useEffect(() => {
 
-        (item) => item.id === Number(id)
+        async function loadProject(){
 
-    );
+            const data = await getProject(id);
+
+            setProject(data);
+
+        }
+
+
+        loadProject();
+
+
+    }, [id]);
 
 
 
@@ -33,7 +42,7 @@ function ProjectDetails() {
             <section className="project-details">
 
                 <h1>
-                    Projet introuvable
+                    Chargement du projet...
                 </h1>
 
             </section>
@@ -87,7 +96,7 @@ function ProjectDetails() {
             <div className="project-workflow">
 
 
-                <ProjectStepCard
+                   <ProjectStepCard
 
                     icon="📝"
 
@@ -95,10 +104,9 @@ function ProjectDetails() {
 
                     description="Créer ou améliorer le scénario."
 
-                     path={`/projects/${project.id}/script`}
+                    path={`/projects/${project.id}/scriptEditor`}
 
                 />
-
 
 
                 <ProjectStepCard
@@ -114,7 +122,6 @@ function ProjectDetails() {
                 />
 
 
-
                 <ProjectStepCard
 
                     icon="🎤"
@@ -128,7 +135,6 @@ function ProjectDetails() {
                 />
 
 
-
                 <ProjectStepCard
 
                     icon="🎬"
@@ -139,8 +145,7 @@ function ProjectDetails() {
 
                     path={`/projects/${project.id}/edit`}
 
-                />
-
+                /> 
 
             </div>
 

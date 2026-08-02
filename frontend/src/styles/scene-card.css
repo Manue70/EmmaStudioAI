@@ -1,0 +1,57 @@
+.scene-card {
+
+    background:white;
+
+    border-radius:16px;
+
+    padding:20px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+
+    margin-bottom:20px;
+
+}
+
+
+
+.scene-header {
+
+    display:flex;
+
+    justify-content:space-between;
+
+}
+
+
+
+.scene-content h3 {
+
+    margin-top:15px;
+
+}
+
+
+
+.scene-actions {
+
+    display:flex;
+
+    gap:10px;
+
+    margin-top:20px;
+
+}
+
+
+
+.scene-actions button {
+
+    padding:10px 15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}

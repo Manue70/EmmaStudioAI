@@ -1,0 +1,64 @@
+.script-editor {
+
+    padding: 40px;
+
+}
+
+
+
+.script-header {
+
+    margin-bottom: 30px;
+
+}
+
+
+
+.script-generator,
+.script-result {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    margin-bottom: 25px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+
+}
+
+
+
+.script-editor textarea {
+
+    width: 100%;
+
+    min-height: 150px;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    border: 1px solid #ddd;
+
+    resize: vertical;
+
+}
+
+
+
+.script-editor button {
+
+    margin-top: 15px;
+
+    padding: 12px 25px;
+
+    border-radius: 10px;
+
+    border: none;
+
+    cursor: pointer;
+
+}

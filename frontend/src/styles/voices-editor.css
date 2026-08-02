@@ -1,0 +1,57 @@
+.voices-editor {
+
+    padding:40px;
+
+}
+
+
+
+.voices-list {
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+    margin-top:30px;
+
+}
+
+
+
+.voice-settings {
+
+    margin-top:40px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:16px;
+
+}
+
+
+
+.voice-settings input {
+
+    width:100%;
+
+}
+
+
+
+.save-voice-btn {
+
+    margin-top:30px;
+
+    padding:15px 25px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+}

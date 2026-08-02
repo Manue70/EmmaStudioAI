@@ -41,7 +41,33 @@ function ProjectCard({ project, onDelete }) {
                     ⏱️ {project.duration}
                 </p>
 
+                <p>
+                    📝 Script : 
+                    {
+                        project.script 
+                        ? " ✅ Terminé" 
+                        : " ⏳ En attente"
+                    }
+                </p>
 
+
+                <div className="progress-container">
+
+                    <div 
+                        className="progress-bar"
+                        style={{
+                            width: `${project.progress || 0}%`
+                        }}
+                    >
+
+                    </div>
+
+                </div>
+
+
+                <p>
+                    Progression : {project.progress || 0}%
+                </p>
 
                 <div className="project-status">
 

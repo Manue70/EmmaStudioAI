@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { getProjects, deleteProject as deleteProjectApi } from "../api/projectsApi";
 
 import "../styles/projects.css";
 
@@ -15,52 +16,72 @@ function Projects() {
     const [isModalOpen, setIsModalOpen] = useState(false);
 
 
-    const [projects, setProjects] = useState(() => {
+    const [projects, setProjects] = useState([]);
 
-        const savedProjects = localStorage.getItem("emmaProjects");
 
-        return savedProjects
-            ? JSON.parse(savedProjects)
-            : [];
 
-    });
+    // Charger les projets depuis PostgreSQL
 
-   
+    async function loadProjects() {
+
+        try {
+
+            const data = await getProjects();
+
+            setProjects(data);
+
+
+        } catch (error) {
+
+            console.error(
+                "Erreur chargement projets :",
+                error
+            );
+
+        }
+
+    }
+
+
+
     useEffect(() => {
 
-        localStorage.setItem(
-            "emmaProjects",
-            JSON.stringify(projects)
-        );
+        loadProjects();
 
-    }, [projects]);
+    }, []);
 
 
-    function addProject(project){
 
-        setProjects([
-            ...projects,
-            project
-        ]);
+
+
+    async function deleteProject(projectId) {
+
+        try {
+
+            await deleteProjectApi(projectId);
+
+
+            await loadProjects();
+
+
+        } catch(error) {
+
+            console.error(
+                "Erreur suppression projet :",
+                error
+            );
+
+        }
 
     }
 
 
-    function deleteProject(projectId){
 
-        const updatedProjects = projects.filter(
-            (project) => project.id !== projectId
-        );
-
-
-         setProjects(updatedProjects);
-
-
-    }
 
     return (
 
         <section className="projects-page">
+
 
 
             <div className="projects-header">
@@ -82,9 +103,12 @@ function Projects() {
 
 
 
-                <button 
+                <button
+
                     className="new-project-btn"
+
                     onClick={() => setIsModalOpen(true)}
+
                 >
 
                     + Nouveau projet
@@ -96,10 +120,11 @@ function Projects() {
 
 
 
+
             <div className="projects-container">
 
 
-               {
+                {
                     projects.length === 0 ? (
 
                         <div className="empty-projects">
@@ -108,9 +133,11 @@ function Projects() {
                                 Aucun projet
                             </h2>
 
+
                             <p>
                                 Crée ton premier projet avec Ember 🐉
                             </p>
+
 
                         </div>
 
@@ -119,8 +146,12 @@ function Projects() {
 
 
                         <div className="projects-list">
-                             {
+
+
+                            {
+
                                 projects.map((project) => (
+
 
                                     <ProjectCard
 
@@ -132,7 +163,9 @@ function Projects() {
 
                                     />
 
+
                                 ))
+
                             }
 
 
@@ -140,6 +173,7 @@ function Projects() {
 
 
                     )
+
                 }
 
 
@@ -147,19 +181,28 @@ function Projects() {
 
 
 
+
             {
+
                 isModalOpen && (
+
 
                     <ProjectModal
 
+
                         onClose={() => setIsModalOpen(false)}
 
-                        addProject={addProject}
+
+                        refreshProjects={loadProjects}
+
 
                     />
 
+
                 )
+
             }
+
 
 
         </section>

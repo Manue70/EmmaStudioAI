@@ -1,9 +1,30 @@
-import React from "react";
+import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
+
+import { getProjects } from "../api/projectsApi";
+
 import "../styles/dashboard.css";
 
 
 function Dashboard() {
+
+    const [projects, setProjects] = useState([]);
+
+    useEffect(() => {
+
+        async function loadProjects(){
+
+            const data = await getProjects();
+
+            setProjects(data);
+
+        }
+
+
+        loadProjects();
+
+
+    }, []);
 
     return (
 
@@ -109,7 +130,51 @@ function Dashboard() {
 
                 <div className="project-box">
 
-                    Aucun projet pour le moment 🐉
+
+                    {
+                        projects.length === 0 ? (
+
+                            <p>
+                                Aucun projet pour le moment 🐉
+                            </p>
+
+                        ) : (
+
+
+                            projects.slice(0,3).map(project => (
+
+                                <Link
+
+                                    key={project.id}
+
+                                    to={`/projects/${project.id}`}
+
+                                    className="dashboard-project"
+
+                                >
+
+                                    <h3>
+                                        🎬 {project.name}
+                                    </h3>
+
+
+                                    <p>
+                                        {project.type}
+                                    </p>
+
+
+                                    <p>
+                                        Progression : {project.progress}%
+                                    </p>
+
+
+                                </Link>
+
+                            ))
+
+                        )
+                    }
+
 
                 </div>
 
