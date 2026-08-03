@@ -1,7 +1,7 @@
 :root{
     --background:#111827;
     --card:#1F2937;
-    --text:#F9FAFB;
+    --text:#e8eff5;
     --text-secondary:#9CA3AF;
     --primary:#7C3AED;
     --primary-hover:#6D28D9;
@@ -21,7 +21,7 @@
 .welcome-card {
 
     background: #111827;
-    color: white;
+    color: rgb(247, 142, 142);
 
     padding: 30px;
 
@@ -39,7 +39,7 @@
 
 .welcome-card p {
 
-    color: #d1d5db;
+    color: #5893eb;
 
 }
 
@@ -63,7 +63,7 @@
 
 .action-card {
 
-    background: white;
+    background: rgb(207, 176, 176);
 
     padding: 25px;
 
@@ -97,7 +97,7 @@
 
 .project-box {
 
-    background: #f3f4f6;
+    background: #8daff3;
 
     padding: 30px;
 
@@ -125,4 +125,7 @@
     }
 
 
+}
+.main-content {
+    background-color: rgb(191, 201, 247);
 }

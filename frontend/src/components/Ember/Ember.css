@@ -1,0 +1,50 @@
+.ember {
+
+    position: fixed;
+
+    bottom:25px;
+    right:35px;
+
+    width:400px;
+    height:325px;
+
+    z-index:999;
+
+}
+
+
+.ember-part {
+
+    position:absolute;
+
+    width:100%;
+
+    height:auto;
+
+    left:0;
+    top:0;
+
+}
+
+.fire{
+    display:none;
+}
+
+
+.eye-left{
+    width:150px;
+    top:100px;
+    left:160px;
+}
+
+
+.eye-right{
+    width:100px;
+    top:135px;
+    left:145px;
+}
+
+.eye-left,
+.eye-right{
+    transform-origin:center center;
+}
